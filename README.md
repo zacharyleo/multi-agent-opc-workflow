@@ -34,3 +34,6 @@ shared written records, and human approval gates:
 
 Running daily in a personal deployment since late 2026. This repository
 documents the architecture and lessons; operational data stays private.
+
+## Docs
+- [Architecture](docs/architecture.md) — system diagram, daily loop, guardrails.
