@@ -37,3 +37,8 @@ documents the architecture and lessons; operational data stays private.
 
 ## Docs
 - [Architecture](docs/architecture.md) — system diagram, daily loop, guardrails.
+
+
+## License
+
+MIT — see [LICENSE](LICENSE).
