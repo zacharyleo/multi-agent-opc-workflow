@@ -37,6 +37,8 @@ documents the architecture and lessons; operational data stays private.
 
 ## Docs
 - [Architecture](docs/architecture.md) — system diagram, daily loop, guardrails.
+- [Roadmap](ROADMAP.md) — what gets documented next, and in what order.
+  - [Templates](templates/) — task brief, daily routine, cross-review checklist, approval gate.
 
 
 ## License
