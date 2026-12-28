@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-28
+- Added ROADMAP.md and reusable templates (task brief, daily routine, cross-review checklist, approval gate).
+- Added issue and pull request templates.
+
 ## 2026-12-16
 - Added MIT license and contributing guide.
 
